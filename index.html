@@ -4,7 +4,7 @@ layout: default
 
 <h1>Muh Game Reviews</h1>
 
-<div class="controls">
+<!-- <div class="controls">
     <input id="search" type="text" placeholder="Search games...">
 
     <select id="sort">
@@ -41,10 +41,44 @@ layout: default
         </option>
 
     </select>
-</div>
+</div> -->
+
+{% assign ratings = "11,10,9,8,7,6,5,4,3,2,0" | split: "," %}
+
+{% for rating in ratings %}
+
+<h2 class="rating-header">
+    {% if rating == "11" %}
+    The Greatest of All Time {{ rating }}/10
+    {% elsif rating == "10" %}
+    Masterpiece {{ rating }}/10
+    {% elsif rating == "9" %}
+    Top of Their Game {{ rating }}/10
+    {% elsif rating == "8" %}
+    Exceptionally Good {{ rating }}/10
+    {% elsif rating == "7" %}
+    Still Very Fun {{ rating }}/10
+    {% elsif rating == "6" %}
+    Decent {{ rating }}/10
+    {% elsif rating == "5" %}
+    Meh {{ rating }}/10
+    {% elsif rating == "4" %}
+    Something is Very Wrong {{ rating }}/10
+    {% elsif rating == "3" %}
+    Unacceptable {{ rating }}/10
+    {% elsif rating == "2" %}
+    Waste of My Time {{ rating }}/10
+    {% elsif rating == "0" %}
+    Hall of Shame {{ rating }}/10
+    {% else %}
+    ⭐ {{ rating }}/10
+    {% endif %}
+</h2>
 
 <div id="games" class="game-grid">
     {% for game in site.data.reviews %}
+    {% assign int_num = game.MyRating | floor | append: "" %}
+    {% if int_num == rating %}
     <div class="game-card {% if game.MyRating > 10 %}goat{% endif %}" data-name="{{ game.Name | downcase }}"
         data-rating="{{ game.MyRating }}" data-release="{{ game.RawgInfo.Released }}"
         data-complete="{{ game.DateCompleted }}">
@@ -85,5 +119,7 @@ layout: default
             </div>
         </div>
     </div>
+    {% endif %}
     {% endfor %}
 </div>
+{% endfor %}

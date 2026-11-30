@@ -141,6 +141,31 @@
         }
     },
     {
+        "Name": "Dark Souls: Prepare to Die",
+        "Slug": "dark-souls-prepare-to-die",
+        "MyRating": 11,
+        "DateCompleted": "2015",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 14962,
+            "Name": "Dark Souls: Prepare To Die Edition",
+            "Slug": "dark-souls-prepare-to-die-edition",
+            "Released": "2012-08-23",
+            "Description": "\u003Cp\u003EDark Souls: Prepare To Die Edition is an RPG set in the grim landscapes of Lordran, bringing the series for the first time on PCs. An open, seamless world, which spans from the top of the mountains to the lowest depths, offers players a new experience in the form of constant dangers and easily overpowering enemies.\u003Cbr /\u003E\nThe main character of the game is the Chosen Undead, whose features and background are customizable by the player, following a steep path of fate, death, and life after death. The time is running short in the world, and only you can decide, will it hold fast or expire. The evergreen hills and the thick forests, the dark dungeons and the burning lakes of lava underneath the earth, all shall welcome the Chosen Undead with a deadly embrace. The outstanding soundtrack lets all the players immerse in the world of Dark Souls. \u003Cbr /\u003E\nThe game features a well-crafted fighting system, with various weapons and armor, magical enchantments and handy tools to help the player on their journey. Another point of interest would be the multiplayer mode, allowing players to invade each other\u2019s worlds, and fight to the death or cooperate and take on the strongest in-game bosses.\u003C/p\u003E",
+            "Metacritic": 85,
+            "Genres": [
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                }
+            ],
+            "Rating": 4.37
+        }
+    },
+    {
         "Name": "Cassete Beasts",
         "Slug": "cassete-beasts",
         "MyRating": 10,
@@ -191,34 +216,6 @@
         }
     },
     {
-        "Name": "Halls of Torment",
-        "Slug": "halls-of-torment",
-        "MyRating": 10,
-        "DateCompleted": "2023",
-        "System": "BBD/PC",
-        "ImageURI": null,
-        "RawgInfo": {
-            "Id": 947973,
-            "Name": "Halls Of Torment",
-            "Slug": "halls-of-torment",
-            "Released": null,
-            "Description": "Halls of Torment is a horde survival game in a pre rendered retro look reminiscent of RPGs from the late 90s. Choose one of many hero characters and descend into the deadly Halls of Torment. Fight unholy horrors from beyond and survive wave after wave until you face one of the tormented lords. Advance your hero with character traits, abilities, and items. Create a new powerful build during each run. Explore various underground expanses and find new powerful items that enable you to venture even deeper into the abyss.\u003Ch3\u003EFeatures\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003EQuick and casual runs of maximum 30 minutes\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EOld school pre rendered artstyle\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EQuest based meta progression\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003ELarge selection of diverse abilities, traits, and items, all enabling you to create interesting synergies\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EDiverse bosses featuring unique mechanics and attack patterns\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EItems can be retrieved to the overworld and used to customize future runs\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EDozens of interesting characters allowing many different playstyles\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EUnlock and explore multiple interesting and challenging underground worlds\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EInteractable environments: Use traps and hazards to your advantage!\u003C/li\u003E\u003C/ul\u003E\u003Ch3\u003EEarly Access Content\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E3\u002B stages unique environment\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E7\u002B playable characters\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E11\u002B different and upgradable abilities\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E12\u002B unique bosses\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E30\u002B unique monsters\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E14\u002B blessings making you stronger for each attempt\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E50\u002B different items to unlock and retrieve\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E500\u002B traits that upgrade characters and abilities\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E150\u002B quests to complete\u003C/li\u003E\u003C/ul\u003E\u003Cbr/\u003EThis is the content the early access will start with and will be expanded on until the final release.",
-            "Metacritic": null,
-            "Genres": [
-                {
-                    "Name": "Action"
-                },
-                {
-                    "Name": "RPG"
-                },
-                {
-                    "Name": "Indie"
-                }
-            ],
-            "Rating": 3.96
-        }
-    },
-    {
         "Name": "Blasphemous 2",
         "Slug": "blasphemous-2",
         "MyRating": 10,
@@ -247,31 +244,6 @@
                 }
             ],
             "Rating": 4.22
-        }
-    },
-    {
-        "Name": "Ratchet \u0026 Clank: Rift Apart",
-        "Slug": "ratchet-clank-rift-apart",
-        "MyRating": 10,
-        "DateCompleted": "2023",
-        "System": "PC",
-        "ImageURI": null,
-        "RawgInfo": {
-            "Id": 727315,
-            "Name": "Ratchet \u0026 Clank: Rift Apart",
-            "Slug": "ratchet-clank-rift-apart",
-            "Released": "2021-06-11",
-            "Description": "\u003Cp\u003EBLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE\u003Cbr /\u003E\nThe intergalactic adventurers are back with a bang. Help them stop a robotic emperor intent on conquering cross-dimensional worlds, with their own universe next in the firing line.\u003Cbr /\u003E\n- Blast your way home with an arsenal of outrageous weaponry.\u003Cbr /\u003E\n- Experience the shuffle of dimensional rifts and dynamic gameplay.\u003Cbr /\u003E\n- Explore never-before-seen planets and alternate dimension versions of old favorites.\u003C/p\u003E",
-            "Metacritic": 88,
-            "Genres": [
-                {
-                    "Name": "Action"
-                },
-                {
-                    "Name": "Adventure"
-                }
-            ],
-            "Rating": 4.38
         }
     },
     {
@@ -618,31 +590,6 @@
         }
     },
     {
-        "Name": "Dark Souls: Prepare to Die",
-        "Slug": "dark-souls-prepare-to-die",
-        "MyRating": 10,
-        "DateCompleted": "2015",
-        "System": "PC",
-        "ImageURI": null,
-        "RawgInfo": {
-            "Id": 14962,
-            "Name": "Dark Souls: Prepare To Die Edition",
-            "Slug": "dark-souls-prepare-to-die-edition",
-            "Released": "2012-08-23",
-            "Description": "\u003Cp\u003EDark Souls: Prepare To Die Edition is an RPG set in the grim landscapes of Lordran, bringing the series for the first time on PCs. An open, seamless world, which spans from the top of the mountains to the lowest depths, offers players a new experience in the form of constant dangers and easily overpowering enemies.\u003Cbr /\u003E\nThe main character of the game is the Chosen Undead, whose features and background are customizable by the player, following a steep path of fate, death, and life after death. The time is running short in the world, and only you can decide, will it hold fast or expire. The evergreen hills and the thick forests, the dark dungeons and the burning lakes of lava underneath the earth, all shall welcome the Chosen Undead with a deadly embrace. The outstanding soundtrack lets all the players immerse in the world of Dark Souls. \u003Cbr /\u003E\nThe game features a well-crafted fighting system, with various weapons and armor, magical enchantments and handy tools to help the player on their journey. Another point of interest would be the multiplayer mode, allowing players to invade each other\u2019s worlds, and fight to the death or cooperate and take on the strongest in-game bosses.\u003C/p\u003E",
-            "Metacritic": 85,
-            "Genres": [
-                {
-                    "Name": "Action"
-                },
-                {
-                    "Name": "RPG"
-                }
-            ],
-            "Rating": 4.37
-        }
-    },
-    {
         "Name": "Tomb Raider",
         "Slug": "tomb-raider",
         "MyRating": 10,
@@ -746,31 +693,6 @@
                 }
             ],
             "Rating": 4.45
-        }
-    },
-    {
-        "Name": "Marvel Midnight Suns",
-        "Slug": "marvel-midnight-suns",
-        "MyRating": 10,
-        "DateCompleted": "2024",
-        "System": "PC",
-        "ImageURI": null,
-        "RawgInfo": {
-            "Id": 650604,
-            "Name": "Marvel\u0027s Midnight Suns",
-            "Slug": "marvels-midnight-suns",
-            "Released": "2022-12-02",
-            "Description": "\u003Cp\u003EMarvel\u2019s Midnight Suns is a new tactical RPG set in the darker side of the Marvel Universe, putting you face-to-face against demonic forces of the underworld as you team up with and live among the Midnight Suns, Earth\u0026#39;s last line of defense.\u003C/p\u003E\n\u003Cp\u003EAfter centuries of sleep, Lilith, Mother of Demons, has been revived by Hydra through a twist of dark magic and science. Lilith stops at nothing to complete an ancient prophecy and bring back her evil master, Chthon. Pushed to the brink, the Avengers desperately look to fight fire with hellfire and enlist the help of the Midnight Suns - Nico Minoru, Blade, Magik and Ghost Rider - young heroes with powers deeply rooted in the supernatural, formed to prevent the very prophecy Lilith aims to fulfill. Together, they resurrect an ancient warrior - the Hunter, Lilith\u2019s forsaken child and the only hero known to have ever defeated her. In the face of fallen allies and the fate of the world at stake, it will be up to you to rise up against the darkness!\u003C/p\u003E\n\u003Cp\u003EFrom the legendary studio that changed strategy and tactics games forever comes a new title, offering cinematic tactical combat with a Super Hero flair, friendships to forge with iconic heroes, and an unforgettable adventure that dives deep into the darker side of Marvel.\u003C/p\u003E",
-            "Metacritic": null,
-            "Genres": [
-                {
-                    "Name": "RPG"
-                },
-                {
-                    "Name": "Strategy"
-                }
-            ],
-            "Rating": 3.98
         }
     },
     {
@@ -902,6 +824,31 @@
         }
     },
     {
+        "Name": "Ratchet \u0026 Clank: Rift Apart",
+        "Slug": "ratchet-clank-rift-apart",
+        "MyRating": 9.9,
+        "DateCompleted": "2023",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 727315,
+            "Name": "Ratchet \u0026 Clank: Rift Apart",
+            "Slug": "ratchet-clank-rift-apart",
+            "Released": "2021-06-11",
+            "Description": "\u003Cp\u003EBLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE\u003Cbr /\u003E\nThe intergalactic adventurers are back with a bang. Help them stop a robotic emperor intent on conquering cross-dimensional worlds, with their own universe next in the firing line.\u003Cbr /\u003E\n- Blast your way home with an arsenal of outrageous weaponry.\u003Cbr /\u003E\n- Experience the shuffle of dimensional rifts and dynamic gameplay.\u003Cbr /\u003E\n- Explore never-before-seen planets and alternate dimension versions of old favorites.\u003C/p\u003E",
+            "Metacritic": 88,
+            "Genres": [
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "Adventure"
+                }
+            ],
+            "Rating": 4.38
+        }
+    },
+    {
         "Name": "Remnant: From the Ashes",
         "Slug": "remnant-from-the-ashes",
         "MyRating": 9.9,
@@ -1018,6 +965,34 @@
                 }
             ],
             "Rating": 4.43
+        }
+    },
+    {
+        "Name": "Halls of Torment",
+        "Slug": "halls-of-torment",
+        "MyRating": 9.8,
+        "DateCompleted": "2023",
+        "System": "BBD/PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 947973,
+            "Name": "Halls Of Torment",
+            "Slug": "halls-of-torment",
+            "Released": null,
+            "Description": "Halls of Torment is a horde survival game in a pre rendered retro look reminiscent of RPGs from the late 90s. Choose one of many hero characters and descend into the deadly Halls of Torment. Fight unholy horrors from beyond and survive wave after wave until you face one of the tormented lords. Advance your hero with character traits, abilities, and items. Create a new powerful build during each run. Explore various underground expanses and find new powerful items that enable you to venture even deeper into the abyss.\u003Ch3\u003EFeatures\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003EQuick and casual runs of maximum 30 minutes\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EOld school pre rendered artstyle\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EQuest based meta progression\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003ELarge selection of diverse abilities, traits, and items, all enabling you to create interesting synergies\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EDiverse bosses featuring unique mechanics and attack patterns\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EItems can be retrieved to the overworld and used to customize future runs\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EDozens of interesting characters allowing many different playstyles\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EUnlock and explore multiple interesting and challenging underground worlds\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003EInteractable environments: Use traps and hazards to your advantage!\u003C/li\u003E\u003C/ul\u003E\u003Ch3\u003EEarly Access Content\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E3\u002B stages unique environment\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E7\u002B playable characters\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E11\u002B different and upgradable abilities\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E12\u002B unique bosses\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E30\u002B unique monsters\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E14\u002B blessings making you stronger for each attempt\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E50\u002B different items to unlock and retrieve\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E500\u002B traits that upgrade characters and abilities\u003Cbr/\u003E\u003C/li\u003E\u003Cli\u003E150\u002B quests to complete\u003C/li\u003E\u003C/ul\u003E\u003Cbr/\u003EThis is the content the early access will start with and will be expanded on until the final release.",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                },
+                {
+                    "Name": "Indie"
+                }
+            ],
+            "Rating": 3.96
         }
     },
     {
@@ -1229,7 +1204,57 @@
                     "Name": "Adventure"
                 }
             ],
-            "Rating": 4.67
+            "Rating": 4.68
+        }
+    },
+    {
+        "Name": "A Plague Tale: Innocence",
+        "Slug": "a-plague-tale-innocence",
+        "MyRating": 9.8,
+        "DateCompleted": "2025",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 59359,
+            "Name": "A Plague Tale: Innocence",
+            "Slug": "a-plague-tale-innocence",
+            "Released": "2019-05-13",
+            "Description": "",
+            "Metacritic": 82,
+            "Genres": [
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "Action"
+                }
+            ],
+            "Rating": 4.14
+        }
+    },
+    {
+        "Name": "Marvel Midnight Suns",
+        "Slug": "marvel-midnight-suns",
+        "MyRating": 9.7,
+        "DateCompleted": "2024",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 650604,
+            "Name": "Marvel\u0027s Midnight Suns",
+            "Slug": "marvels-midnight-suns",
+            "Released": "2022-12-02",
+            "Description": "\u003Cp\u003EMarvel\u2019s Midnight Suns is a new tactical RPG set in the darker side of the Marvel Universe, putting you face-to-face against demonic forces of the underworld as you team up with and live among the Midnight Suns, Earth\u0026#39;s last line of defense.\u003C/p\u003E\n\u003Cp\u003EAfter centuries of sleep, Lilith, Mother of Demons, has been revived by Hydra through a twist of dark magic and science. Lilith stops at nothing to complete an ancient prophecy and bring back her evil master, Chthon. Pushed to the brink, the Avengers desperately look to fight fire with hellfire and enlist the help of the Midnight Suns - Nico Minoru, Blade, Magik and Ghost Rider - young heroes with powers deeply rooted in the supernatural, formed to prevent the very prophecy Lilith aims to fulfill. Together, they resurrect an ancient warrior - the Hunter, Lilith\u2019s forsaken child and the only hero known to have ever defeated her. In the face of fallen allies and the fate of the world at stake, it will be up to you to rise up against the darkness!\u003C/p\u003E\n\u003Cp\u003EFrom the legendary studio that changed strategy and tactics games forever comes a new title, offering cinematic tactical combat with a Super Hero flair, friendships to forge with iconic heroes, and an unforgettable adventure that dives deep into the darker side of Marvel.\u003C/p\u003E",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "RPG"
+                },
+                {
+                    "Name": "Strategy"
+                }
+            ],
+            "Rating": 3.98
         }
     },
     {
@@ -1504,7 +1529,7 @@
                     "Name": "Action"
                 }
             ],
-            "Rating": 4.46
+            "Rating": 4.47
         }
     },
     {
@@ -1605,6 +1630,28 @@
                 }
             ],
             "Rating": 0
+        }
+    },
+    {
+        "Name": "HellDivers 2",
+        "Slug": "helldivers-2",
+        "MyRating": 9.6,
+        "DateCompleted": "2024",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 976564,
+            "Name": "HELLDIVERS 2",
+            "Slug": "helldivers-2",
+            "Released": "2024-02-08",
+            "Description": "",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Action"
+                }
+            ],
+            "Rating": 4.24
         }
     },
     {
@@ -1898,6 +1945,37 @@
         }
     },
     {
+        "Name": "Car Mechanic Simulator 2021",
+        "Slug": "car-mechanic-simulator-2021",
+        "MyRating": 9.5,
+        "DateCompleted": "2025",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 613534,
+            "Name": "Motorcycle Mechanic Simulator 2021",
+            "Slug": "motorcycle-mechanic-simulator-2021-prologue",
+            "Released": "2021-11-17",
+            "Description": "",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Casual"
+                },
+                {
+                    "Name": "Racing"
+                },
+                {
+                    "Name": "Indie"
+                },
+                {
+                    "Name": "Simulation"
+                }
+            ],
+            "Rating": 3.62
+        }
+    },
+    {
         "Name": "Blasphemous",
         "Slug": "blasphemous",
         "MyRating": 9.4,
@@ -1925,7 +2003,7 @@
                     "Name": "Platformer"
                 }
             ],
-            "Rating": 4.06
+            "Rating": 4.05
         }
     },
     {
@@ -2075,7 +2153,7 @@
                     "Name": "RPG"
                 }
             ],
-            "Rating": 3.8
+            "Rating": 3.81
         }
     },
     {
@@ -3050,7 +3128,7 @@
                     "Name": "Indie"
                 }
             ],
-            "Rating": 3.94
+            "Rating": 3.95
         }
     },
     {
@@ -3079,6 +3157,40 @@
                 }
             ],
             "Rating": 4.22
+        }
+    },
+    {
+        "Name": "Core Keeper",
+        "Slug": "core-keeper",
+        "MyRating": 8.8,
+        "DateCompleted": "2025",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 616688,
+            "Name": "Core Keeper",
+            "Slug": "core-keeper",
+            "Released": "2024-08-26",
+            "Description": "",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                },
+                {
+                    "Name": "Casual"
+                },
+                {
+                    "Name": "Indie"
+                }
+            ],
+            "Rating": 3.94
         }
     },
     {
@@ -3833,7 +3945,32 @@
                     "Name": "Indie"
                 }
             ],
-            "Rating": 3.42
+            "Rating": 3.43
+        }
+    },
+    {
+        "Name": "Monster Hunter Wilds",
+        "Slug": "monster-hunter-wilds",
+        "MyRating": 8.5,
+        "DateCompleted": "2025",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 494393,
+            "Name": "Monster Hunter Rise",
+            "Slug": "monster-hunter-rise",
+            "Released": "2021-03-26",
+            "Description": "",
+            "Metacritic": 87,
+            "Genres": [
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                }
+            ],
+            "Rating": 4.17
         }
     },
     {
@@ -4165,6 +4302,34 @@
                 }
             ],
             "Rating": 3.91
+        }
+    },
+    {
+        "Name": "What the Car?",
+        "Slug": "what-the-car",
+        "MyRating": 8.2,
+        "DateCompleted": "2024",
+        "System": "BBD",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 275683,
+            "Name": "What Never Was",
+            "Slug": "what-never-was",
+            "Released": "2019-01-10",
+            "Description": "",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Indie"
+                },
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "Puzzle"
+                }
+            ],
+            "Rating": 3.62
         }
     },
     {
@@ -4548,7 +4713,7 @@
                     "Name": "Adventure"
                 }
             ],
-            "Rating": 4.33
+            "Rating": 4.34
         }
     },
     {
@@ -4810,7 +4975,7 @@
                     "Name": "Indie"
                 }
             ],
-            "Rating": 3.97
+            "Rating": 3.98
         }
     },
     {
@@ -5438,6 +5603,34 @@
         }
     },
     {
+        "Name": "Golf Club Nostalgia",
+        "Slug": "golf-club-nostalgia",
+        "MyRating": 6.5,
+        "DateCompleted": "2022",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 58939,
+            "Name": "Golf Club: Wasteland",
+            "Slug": "golf-club-wasteland",
+            "Released": "2018-06-24",
+            "Description": "",
+            "Metacritic": 77,
+            "Genres": [
+                {
+                    "Name": "Casual"
+                },
+                {
+                    "Name": "Indie"
+                },
+                {
+                    "Name": "Sports"
+                }
+            ],
+            "Rating": 3.88
+        }
+    },
+    {
         "Name": "CONVERGENCE: A League of Legends Story\u2122",
         "Slug": "convergence-a-league-of-legends-story",
         "MyRating": 6.4,
@@ -5930,6 +6123,37 @@
         }
     },
     {
+        "Name": "Overwatch",
+        "Slug": "overwatch",
+        "MyRating": 5.2,
+        "DateCompleted": "2016",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 22508,
+            "Name": "Overwatch",
+            "Slug": "overwatch",
+            "Released": "2016-05-24",
+            "Description": "",
+            "Metacritic": 91,
+            "Genres": [
+                {
+                    "Name": "Casual"
+                },
+                {
+                    "Name": "Shooter"
+                },
+                {
+                    "Name": "Massively Multiplayer"
+                },
+                {
+                    "Name": "Action"
+                }
+            ],
+            "Rating": 4.13
+        }
+    },
+    {
         "Name": "Dragon Age 2",
         "Slug": "dragon-age-2",
         "MyRating": 4,
@@ -6061,6 +6285,31 @@
         }
     },
     {
+        "Name": "Destiny 2",
+        "Slug": "destiny-2",
+        "MyRating": 3,
+        "DateCompleted": "2020",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 32,
+            "Name": "Destiny 2",
+            "Slug": "destiny-2",
+            "Released": "2017-09-06",
+            "Description": "",
+            "Metacritic": 82,
+            "Genres": [
+                {
+                    "Name": "Shooter"
+                },
+                {
+                    "Name": "Action"
+                }
+            ],
+            "Rating": 3.52
+        }
+    },
+    {
         "Name": "Splinter Cell: Double Agent",
         "Slug": "splinter-cell-double-agent",
         "MyRating": 2,
@@ -6086,6 +6335,37 @@
         }
     },
     {
+        "Name": "Wolcen",
+        "Slug": "wolcen",
+        "MyRating": 2,
+        "DateCompleted": "2020",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 11484,
+            "Name": "Wolcen: Lords of Mayhem",
+            "Slug": "wolcen-lords-of-mayhem",
+            "Released": "2020-02-13",
+            "Description": "",
+            "Metacritic": 60,
+            "Genres": [
+                {
+                    "Name": "Indie"
+                },
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                }
+            ],
+            "Rating": 3.35
+        }
+    },
+    {
         "Name": "Diablo 3",
         "Slug": "diablo-3",
         "MyRating": 0,
@@ -6108,6 +6388,62 @@
                 }
             ],
             "Rating": 4.09
+        }
+    },
+    {
+        "Name": "PGA TOUR 2K21",
+        "Slug": "pga-tour-2k21",
+        "MyRating": 0,
+        "DateCompleted": "2026",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 442864,
+            "Name": "PGA TOUR 2K21",
+            "Slug": "pga-tour-2k21",
+            "Released": "2020-08-21",
+            "Description": "",
+            "Metacritic": 75,
+            "Genres": [
+                {
+                    "Name": "Simulation"
+                },
+                {
+                    "Name": "Sports"
+                }
+            ],
+            "Rating": 3.48
+        }
+    },
+    {
+        "Name": "Path of Exile",
+        "Slug": "path-of-exile",
+        "MyRating": 11,
+        "DateCompleted": "2024",
+        "System": "PC",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 10533,
+            "Name": "Path of Exile",
+            "Slug": "path-of-exile",
+            "Released": "2013-10-23",
+            "Description": "",
+            "Metacritic": 86,
+            "Genres": [
+                {
+                    "Name": "Indie"
+                },
+                {
+                    "Name": "Massively Multiplayer"
+                },
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                }
+            ],
+            "Rating": 3.65
         }
     }
 ]
