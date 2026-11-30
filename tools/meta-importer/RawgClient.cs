@@ -8,7 +8,6 @@ namespace MetaImporter
 
         public async Task<RawgSearchResponse?> GetGameSearch(string slug, string apiKey)
         {
-            Console.WriteLine($"Searching: https://api.rawg.io/api/games?search={slug}&key={apiKey}");
             return _httpClient.GetFromJsonAsync<RawgSearchResponse>($"https://api.rawg.io/api/games?search={slug}&key={apiKey}").GetAwaiter().GetResult(); ;
         }
 

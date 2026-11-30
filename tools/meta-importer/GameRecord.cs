@@ -12,6 +12,7 @@ namespace MetaImporter
         public double MyRating { get; set; }
         public string DateCompleted { get; set; } = string.Empty;
         public string System { get; set; } = string.Empty;
+        public string Review {  get; set; } = string.Empty;
 
         // From SteamGrid
         public Uri? ImageURI { get; set; }

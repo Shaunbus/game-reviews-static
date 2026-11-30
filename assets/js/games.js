@@ -1,14 +1,31 @@
 const searchInput =
     document.getElementById("search");
 
+const allCards = Array.from(
+    document.querySelectorAll(".game-card")
+);
+
 searchInput?.addEventListener(
     "input",
     function () {
-        const search = this.value.toLowerCase();
+        const cards =
+            getFilteredCards();
 
-        const cards = document.querySelectorAll(".game-card");
-
-        cards.forEach(card => { const name = card.dataset.name; card.style.display = name.includes(search) ? "" : "none"; });
+        if (
+            sortSelect.value.startsWith("rating")
+        ) {
+            renderByRating(cards);
+        }
+        else if (
+            sortSelect.value.startsWith("release")
+        ) {
+            renderByReleaseYear(cards);
+        }
+        else if (
+            sortSelect.value.startsWith("complete")
+        ) {
+            renderByCompleted(cards);
+        }
     });
 
 const sortSelect = document.getElementById("sort");
@@ -21,17 +38,17 @@ sortSelect?.addEventListener(
             document.getElementById("games");
 
         const cards =
-            Array.from(
-                document.querySelectorAll(
-                    ".game-card"
-                )
-            );
+            getFilteredCards();
 
         switch (this.value) {
             case "rating-desc":
                 cards.sort((a, b) =>
+                    a.dataset.name.localeCompare(
+                        b.dataset.name));
+                cards.sort((a, b) =>
                     Number(b.dataset.rating) -
                     Number(a.dataset.rating));
+
                 break;
 
             case "rating-asc":
@@ -77,5 +94,164 @@ sortSelect?.addEventListener(
                 break;
         }
 
-        cards.forEach(card => grid.appendChild(card));
+        if (this.value.startsWith("release")) {
+            renderByReleaseYear(cards);
+        }
+        else if (this.value.startsWith("complete")) {
+            renderByCompleted(cards);
+        }
+        else if (this.value.startsWith("rating")) {
+            renderByRating(cards);
+        }
+        else {
+            grid.innerHTML = "";
+
+            cards.forEach(card =>
+                grid.appendChild(card));
+        }
+    }
+);
+
+function getFilteredCards() {
+    const search =
+        searchInput.value.toLowerCase();
+
+    return allCards.filter(card =>
+        card.dataset.name.includes(search));
+}
+
+function renderByRating(cards) {
+    const grid =
+        document.getElementById("games");
+
+    grid.innerHTML = "";
+
+    let currentRating = null;
+
+    cards.forEach(card => {
+        const rating = Math.floor(Number(card.dataset.rating))
+
+        if (rating !== currentRating) {
+            currentRating = rating;
+
+            const header =
+                document.createElement("h2");
+
+            header.className =
+                "group-header";
+
+            switch (currentRating) {
+                case 11:
+                    header.textContent = "The Greatest of All Time 11/10";
+                    break;
+                case 10:
+                    header.textContent = "Masterpiece 10/10";
+                    break;
+                case 9:
+                    header.textContent = "Top of Their Game 9/10";
+                    break;
+                case 8:
+                    header.textContent = "Exceptionally Good 8/10";
+                    break;
+                case 7:
+                    header.textContent = "Still Very Fun 7/10";
+                    break;
+                case 6:
+                    header.textContent = "Decent 6/10";
+                    break;
+                case 5:
+                    header.textContent = "Meh 5/10";
+                    break;
+                case 4:
+                    header.textContent = "Something is Very Wrong 4/10";
+                    break;
+                case 3:
+                    header.textContent = "Unacceptable 3/10";
+                    break;
+                case 2:
+                    header.textContent = "Waste of My Time 2/10";
+                    break;
+                case 0:
+                    header.textContent = "Hall of Shame 0/10";
+                    break;
+                default:
+                    header.textContent = currentRating;
+            }
+
+            grid.appendChild(header);
+        }
+
+        grid.appendChild(card);
     });
+}
+
+function renderByReleaseYear(cards) {
+    const grid =
+        document.getElementById("games");
+
+    grid.innerHTML = "";
+
+    let currentYear = null;
+
+    cards.forEach(card => {
+        const year =
+            new Date(card.dataset.release)
+                .getUTCFullYear();
+
+        if (year !== currentYear) {
+            currentYear = year;
+
+            const header =
+                document.createElement("h2");
+
+            header.className =
+                "group-header";
+
+            header.textContent =
+                currentYear;
+
+            grid.appendChild(header);
+        }
+
+        grid.appendChild(card);
+    });
+}
+
+function renderByCompleted(cards) {
+    const grid =
+        document.getElementById("games");
+
+    grid.innerHTML = "";
+
+    let currentYear = null;
+
+    cards.forEach(card => {
+        const year =
+            new Date(card.dataset.complete)
+                .getUTCFullYear();
+        console.log(card.dataset.complete);
+        console.log(new Date(card.dataset.complete));
+        if (year !== currentYear) {
+            currentYear = year;
+
+            const header =
+                document.createElement("h2");
+
+            header.className =
+                "group-header";
+
+            header.textContent =
+                currentYear;
+
+            grid.appendChild(header);
+        }
+
+        grid.appendChild(card);
+    });
+}
+
+sortSelect.value = "rating-desc";
+
+sortSelect.dispatchEvent(
+    new Event("change")
+);

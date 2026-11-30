@@ -28,6 +28,7 @@ namespace MetaImporter
                 MyRating = review.rating,
                 DateCompleted = review.date,
                 System = review.system,
+                Review = review.review,
                 Slug = helper.GenerateSlug(review.name)
             }
             ).ToList();
@@ -82,9 +83,17 @@ namespace MetaImporter
 
                 // Populate it with Metadata
                 // TODO: Make this better, iterate through the search and pick the correct game
+                // Quick bool that will refresh pre-existing, good for fixing wrong RawgIDs
+                bool refreshAll = false;
                 var existing = gamesCache.FirstOrDefault(x => x.Name == game.Name);
                 if (existing is not null)
                 {
+                    if (!refreshAll)
+                    {
+                        Console.WriteLine("Game Already exists and not refreshing all.");
+                        game.RawgInfo = existing.RawgInfo;
+                        continue;
+                    }
                     // Right now I'm going to manually fix IDs and refresh the metadata here
                     var result = rawgClient.GetGame(existing.RawgInfo.Id, rawgApiKey);
                     game.RawgInfo = result.Result;
