@@ -58,27 +58,63 @@ sortSelect?.addEventListener(
                 break;
 
             case "release-desc":
-                cards.sort((a, b) =>
-                    new Date(b.dataset.release) -
-                    new Date(a.dataset.release));
+                cards.sort((a, b) => {
+                    const dateA =
+                        Date.parse(a.dataset.release);
+
+                    const dateB =
+                        Date.parse(b.dataset.release);
+
+                    if (isNaN(dateA)) return 1;
+                    if (isNaN(dateB)) return -1;
+
+                    return dateB - dateA;
+                });
                 break;
 
             case "release-asc":
-                cards.sort((a, b) =>
-                    new Date(a.dataset.release) -
-                    new Date(b.dataset.release));
+                cards.sort((a, b) => {
+                    const dateA =
+                        Date.parse(a.dataset.release);
+
+                    const dateB =
+                        Date.parse(b.dataset.release);
+
+                    if (isNaN(dateA)) return 1;
+                    if (isNaN(dateB)) return -1;
+
+                    return dateA - dateB;
+                });
                 break;
 
             case "complete-desc":
-                cards.sort((a, b) =>
-                    new Date(b.dataset.complete) -
-                    new Date(a.dataset.complete));
+                cards.sort((a, b) => {
+                    const dateA =
+                        Date.parse(a.dataset.complete);
+
+                    const dateB =
+                        Date.parse(b.dataset.complete);
+
+                    if (isNaN(dateA)) return 1;
+                    if (isNaN(dateB)) return -1;
+
+                    return dateB - dateA;
+                });
                 break;
 
             case "complete-asc":
-                cards.sort((a, b) =>
-                    new Date(a.dataset.complete) -
-                    new Date(b.dataset.complete));
+                cards.sort((a, b) => {
+                    const dateA =
+                        Date.parse(a.dataset.complete);
+
+                    const dateB =
+                        Date.parse(b.dataset.complete);
+
+                    if (isNaN(dateA)) return 1;
+                    if (isNaN(dateB)) return -1;
+
+                    return dateA - dateB;
+                });
                 break;
 
             case "name-asc":
@@ -195,8 +231,7 @@ function renderByReleaseYear(cards) {
 
     cards.forEach(card => {
         const year =
-            new Date(card.dataset.release)
-                .getUTCFullYear();
+            card.dataset.release.substring(0, 4);
 
         if (year !== currentYear) {
             currentYear = year;
@@ -227,10 +262,8 @@ function renderByCompleted(cards) {
 
     cards.forEach(card => {
         const year =
-            new Date(card.dataset.complete)
-                .getUTCFullYear();
-        console.log(card.dataset.complete);
-        console.log(new Date(card.dataset.complete));
+            card.dataset.complete.substring(0, 4);
+
         if (year !== currentYear) {
             currentYear = year;
 

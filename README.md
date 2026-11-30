@@ -22,8 +22,10 @@ This is a hobby wobsite of my game reviews. Somewhere around 2013 I started an E
 - [x] Read using RAWG id instead of Slug
 - [x] Add Sorting and Filtering
 - [x] Add Genres
+- [ ] Move Sorting into methods
+- [ ] Add Descriptions
 - [ ] Add Publishers and Devlopers
-- [ ] Add side bar with Top 10s
+- [ ] Add Top 10s
 
 #### C# Tool
 
