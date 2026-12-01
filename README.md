@@ -29,5 +29,6 @@ This is a hobby wobsite of my game reviews. Somewhere around 2013 I started an E
 
 #### C# Tool
 
+- [ ] Point to same files that site uses so no need to manually move things over
 - [ ] Allow selection of image instead of grabbing the highest rated
 - [ ] Allow selection of the correct game instead of grabbing first result as the RAWG search ain't it

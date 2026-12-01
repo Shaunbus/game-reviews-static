@@ -173,6 +173,38 @@
         }
     },
     {
+        "Name": "Path of Exile",
+        "Slug": "path-of-exile",
+        "MyRating": 11,
+        "DateCompleted": "2024",
+        "System": "PC",
+        "Review": "",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 10533,
+            "Name": "Path of Exile",
+            "Slug": "path-of-exile",
+            "Released": "2013-10-23",
+            "Description": "\u003Cp\u003EPath of Exile is inspired by Diablo II and follows it basically in most of the aspects. Randomly filled pre-set of locations, heavy grind and a possibility of replaying most of the areas leaves us with only one possible outcome. \u003C/p\u003E\n\u003Cp\u003EPlayers wake up on grim shores of Wraeclast. Without any knowledge who we are or what have we done, players must start to explore an aggressive and cruel fantasy world of criminals, bandits and murderers. Discover the mystery of a long forgotten the Eternal Empire, and survive.\u003C/p\u003E\n\u003Cp\u003EMechanics are pretty simple. Choose one of six different classes, gather gems for more skills to use and grind good and synergising equipment. Due to replaying, you can grind any needed equipment or resources to buy it from vendors. Infinite loop of gameplay will still be challenging. The cooperative mode allows beating the game with a party of friends up to six people at the same time.\u003C/p\u003E",
+            "Metacritic": 86,
+            "Genres": [
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                },
+                {
+                    "Name": "Massively Multiplayer"
+                },
+                {
+                    "Name": "Indie"
+                }
+            ],
+            "Rating": 3.65
+        }
+    },
+    {
         "Name": "Cassete Beasts",
         "Slug": "cassete-beasts",
         "MyRating": 10,
@@ -4522,6 +4554,32 @@
         }
     },
     {
+        "Name": "Pizza Tower",
+        "Slug": "pizza-tower",
+        "MyRating": 8.2,
+        "DateCompleted": "2026-11-30",
+        "System": "PC",
+        "Review": "I think this would be a hit for sonic fans, art style was not for me. Lots of innovative and evolving gameplay so was fun while it lasted.",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 914795,
+            "Name": "Pizza Tower",
+            "Slug": "pizza-tower",
+            "Released": "2023-01-26",
+            "Description": "",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Indie"
+                },
+                {
+                    "Name": "Action"
+                }
+            ],
+            "Rating": 4.17
+        }
+    },
+    {
         "Name": "Torchlight 2",
         "Slug": "torchlight-2",
         "MyRating": 8.1,
@@ -6688,38 +6746,6 @@
                 }
             ],
             "Rating": 3.48
-        }
-    },
-    {
-        "Name": "Path of Exile",
-        "Slug": "path-of-exile",
-        "MyRating": 11,
-        "DateCompleted": "2024",
-        "System": "PC",
-        "Review": "",
-        "ImageURI": null,
-        "RawgInfo": {
-            "Id": 10533,
-            "Name": "Path of Exile",
-            "Slug": "path-of-exile",
-            "Released": "2013-10-23",
-            "Description": "\u003Cp\u003EPath of Exile is inspired by Diablo II and follows it basically in most of the aspects. Randomly filled pre-set of locations, heavy grind and a possibility of replaying most of the areas leaves us with only one possible outcome. \u003C/p\u003E\n\u003Cp\u003EPlayers wake up on grim shores of Wraeclast. Without any knowledge who we are or what have we done, players must start to explore an aggressive and cruel fantasy world of criminals, bandits and murderers. Discover the mystery of a long forgotten the Eternal Empire, and survive.\u003C/p\u003E\n\u003Cp\u003EMechanics are pretty simple. Choose one of six different classes, gather gems for more skills to use and grind good and synergising equipment. Due to replaying, you can grind any needed equipment or resources to buy it from vendors. Infinite loop of gameplay will still be challenging. The cooperative mode allows beating the game with a party of friends up to six people at the same time.\u003C/p\u003E",
-            "Metacritic": 86,
-            "Genres": [
-                {
-                    "Name": "Action"
-                },
-                {
-                    "Name": "RPG"
-                },
-                {
-                    "Name": "Massively Multiplayer"
-                },
-                {
-                    "Name": "Indie"
-                }
-            ],
-            "Rating": 3.65
         }
     }
 ]
