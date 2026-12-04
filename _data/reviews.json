@@ -3361,6 +3361,38 @@
         }
     },
     {
+        "Name": "Absolum",
+        "Slug": "absolum",
+        "MyRating": 8.8,
+        "DateCompleted": "2026-12-01",
+        "System": "PC",
+        "Review": "This is just a very fun co-op rogue-like brawler. Well executed, only thing keeping it from 9\u0027s or higher are connection issues and not being able to rejoin mid-run if someone drops.",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 998674,
+            "Name": "Absolum",
+            "Slug": "absolum",
+            "Released": "2025-10-09",
+            "Description": "",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Indie"
+                },
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                }
+            ],
+            "Rating": 3.92
+        }
+    },
+    {
         "Name": "Pokemon: Platinum",
         "Slug": "pokemon-platinum",
         "MyRating": 8.7,
@@ -5901,7 +5933,7 @@
         "MyRating": 6.5,
         "DateCompleted": "2022",
         "System": "PC",
-        "Review": "If your looking for a cool story focused game that is sidetracked with inaccurately hitting balls around with then this is 9/10.\r\n\r\nIf your looking for a golf focused game with good controls to make trick shots to then this is a 2/10.\r\n\r\nA cool concept that just lacks solid control around the golfing to really push the genre forward in any way. The awesome level designs don\u0027t mean much when navigating them is poorly implemented.",
+        "Review": "If your looking for a cool story focused game that is sidetracked with inaccurately hitting balls around with then this is 9/10.\n\nIf your looking for a golf focused game with good controls to make trick shots to then this is a 2/10.\n\nA cool concept that just lacks solid control around the golfing to really push the genre forward in any way. The awesome level designs don\u0027t mean much when navigating them is poorly implemented.",
         "ImageURI": null,
         "RawgInfo": {
             "Id": 58939,
@@ -6616,7 +6648,7 @@
         "Name": "Destiny 2",
         "Slug": "destiny-2",
         "MyRating": 3,
-        "DateCompleted": "2020",
+        "DateCompleted": "2024",
         "System": "PC",
         "Review": "",
         "ImageURI": null,

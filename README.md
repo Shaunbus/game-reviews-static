@@ -4,8 +4,9 @@ This is a hobby wobsite of my game reviews. Somewhere around 2013 I started an E
 
 ## Tools
 
-- Using standard [Jekyll Github Pages](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll)
-- Created a C# that:
+- Using standard [Jekyll Github Pages](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll) to hot Static site.
+- Custom Liquid, Javascript, and CSS to create the Cards with sorting, searching, etc.
+- Created a C# tool that:
   1. Reads the exported .csv of my games,
   2. hits some endpoints to gather images and metadata,
   3. and creates a JSON file out of it for the site
@@ -22,7 +23,7 @@ This is a hobby wobsite of my game reviews. Somewhere around 2013 I started an E
 - [x] Read using RAWG id instead of Slug
 - [x] Add Sorting and Filtering
 - [x] Add Genres
-- [ ] Move Sorting into methods
+- [X] Move Sorting into method
 - [ ] Add Descriptions
 - [ ] Add Publishers and Devlopers
 - [ ] Add Top 10s

@@ -8,8 +8,10 @@ const allCards = Array.from(
 searchInput?.addEventListener(
     "input",
     function () {
-        const cards =
+        let cards =
             getFilteredCards();
+
+        cards = sortCards(cards);
 
         if (
             sortSelect.value.startsWith("rating")
@@ -37,98 +39,10 @@ sortSelect?.addEventListener(
         const grid =
             document.getElementById("games");
 
-        const cards =
+        let cards =
             getFilteredCards();
 
-        switch (this.value) {
-            case "rating-desc":
-                cards.sort((a, b) =>
-                    a.dataset.name.localeCompare(
-                        b.dataset.name));
-                cards.sort((a, b) =>
-                    Number(b.dataset.rating) -
-                    Number(a.dataset.rating));
-
-                break;
-
-            case "rating-asc":
-                cards.sort((a, b) =>
-                    Number(a.dataset.rating) -
-                    Number(b.dataset.rating));
-                break;
-
-            case "release-desc":
-                cards.sort((a, b) => {
-                    const dateA =
-                        Date.parse(a.dataset.release);
-
-                    const dateB =
-                        Date.parse(b.dataset.release);
-
-                    if (isNaN(dateA)) return 1;
-                    if (isNaN(dateB)) return -1;
-
-                    return dateB - dateA;
-                });
-                break;
-
-            case "release-asc":
-                cards.sort((a, b) => {
-                    const dateA =
-                        Date.parse(a.dataset.release);
-
-                    const dateB =
-                        Date.parse(b.dataset.release);
-
-                    if (isNaN(dateA)) return 1;
-                    if (isNaN(dateB)) return -1;
-
-                    return dateA - dateB;
-                });
-                break;
-
-            case "complete-desc":
-                cards.sort((a, b) => {
-                    const dateA =
-                        Date.parse(a.dataset.complete);
-
-                    const dateB =
-                        Date.parse(b.dataset.complete);
-
-                    if (isNaN(dateA)) return 1;
-                    if (isNaN(dateB)) return -1;
-
-                    return dateB - dateA;
-                });
-                break;
-
-            case "complete-asc":
-                cards.sort((a, b) => {
-                    const dateA =
-                        Date.parse(a.dataset.complete);
-
-                    const dateB =
-                        Date.parse(b.dataset.complete);
-
-                    if (isNaN(dateA)) return 1;
-                    if (isNaN(dateB)) return -1;
-
-                    return dateA - dateB;
-                });
-                break;
-
-            case "name-asc":
-                cards.sort((a, b) =>
-                    a.dataset.name.localeCompare(
-                        b.dataset.name));
-                break;
-
-            case "name-desc":
-                cards.sort((a, b) =>
-                    b.dataset.name.localeCompare(
-                        a.dataset.name));
-                break;
-        }
+        cards = sortCards(cards);
 
         if (this.value.startsWith("release")) {
             renderByReleaseYear(cards);
@@ -154,6 +68,104 @@ function getFilteredCards() {
 
     return allCards.filter(card =>
         card.dataset.name.includes(search));
+}
+
+function sortCards(cards) {
+    switch (sortSelect.value) {
+        case "rating-desc":
+            cards.sort((a, b) => {
+                const ratingDifference =
+                    Number(b.dataset.rating) -
+                    Number(a.dataset.rating);
+
+                if (ratingDifference !== 0) {
+                    return ratingDifference;
+                }
+
+                return a.dataset.name.localeCompare(
+                    b.dataset.name);
+            });
+            break;
+
+        case "rating-asc":
+            cards.sort((a, b) =>
+                Number(a.dataset.rating) -
+                Number(b.dataset.rating));
+            break;
+
+        case "release-desc":
+            cards.sort((a, b) => {
+                const dateA =
+                    Date.parse(a.dataset.release);
+
+                const dateB =
+                    Date.parse(b.dataset.release);
+
+                if (isNaN(dateA)) return 1;
+                if (isNaN(dateB)) return -1;
+
+                return dateB - dateA;
+            });
+            break;
+
+        case "release-asc":
+            cards.sort((a, b) => {
+                const dateA =
+                    Date.parse(a.dataset.release);
+
+                const dateB =
+                    Date.parse(b.dataset.release);
+
+                if (isNaN(dateA)) return 1;
+                if (isNaN(dateB)) return -1;
+
+                return dateA - dateB;
+            });
+            break;
+
+        case "complete-desc":
+            cards.sort((a, b) => {
+                const dateA =
+                    Date.parse(a.dataset.complete);
+
+                const dateB =
+                    Date.parse(b.dataset.complete);
+
+                if (isNaN(dateA)) return 1;
+                if (isNaN(dateB)) return -1;
+
+                return dateB - dateA;
+            });
+            break;
+
+        case "complete-asc":
+            cards.sort((a, b) => {
+                const dateA =
+                    Date.parse(a.dataset.complete);
+
+                const dateB =
+                    Date.parse(b.dataset.complete);
+
+                if (isNaN(dateA)) return 1;
+                if (isNaN(dateB)) return -1;
+
+                return dateA - dateB;
+            });
+            break;
+
+        case "name-asc":
+            cards.sort((a, b) =>
+                a.dataset.name.localeCompare(
+                    b.dataset.name));
+            break;
+
+        case "name-desc":
+            cards.sort((a, b) =>
+                b.dataset.name.localeCompare(
+                    a.dataset.name));
+            break;
+    }
+    return cards;
 }
 
 function renderByRating(cards) {
