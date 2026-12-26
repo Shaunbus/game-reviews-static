@@ -28,6 +28,9 @@ searchInput?.addEventListener(
         ) {
             renderByCompleted(cards);
         }
+        else {
+            renderByName(cards);
+        }
     });
 
 const sortSelect = document.getElementById("sort");
@@ -35,10 +38,6 @@ const sortSelect = document.getElementById("sort");
 sortSelect?.addEventListener(
     "change",
     function () {
-
-        const grid =
-            document.getElementById("games");
-
         let cards =
             getFilteredCards();
 
@@ -54,10 +53,7 @@ sortSelect?.addEventListener(
             renderByRating(cards);
         }
         else {
-            grid.innerHTML = "";
-
-            cards.forEach(card =>
-                grid.appendChild(card));
+            renderByName(cards);
         }
     }
 );
@@ -68,6 +64,16 @@ function getFilteredCards() {
 
     return allCards.filter(card =>
         card.dataset.name.includes(search));
+}
+
+function renderByName(cards) {
+    const grid =
+        document.getElementById("games");
+
+    grid.innerHTML = "";
+
+    cards.forEach(card =>
+        grid.appendChild(card));
 }
 
 function sortCards(cards) {

@@ -6779,5 +6779,37 @@
             ],
             "Rating": 3.48
         }
+    },
+    {
+        "Name": "Path of Exile 2",
+        "Slug": "path-of-exile-2",
+        "MyRating": 10,
+        "DateCompleted": "2026-12-12",
+        "System": "PC",
+        "Review": "",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 391403,
+            "Name": "Path of Exile 2",
+            "Slug": "path-of-exile-2",
+            "Released": "2026-12-11",
+            "Description": "",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Massively Multiplayer"
+                },
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "RPG"
+                }
+            ],
+            "Rating": 3.6
+        }
     }
 ]
