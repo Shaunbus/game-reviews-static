@@ -759,7 +759,7 @@
                     "Name": "RPG"
                 }
             ],
-            "Rating": 4.45
+            "Rating": 4.46
         }
     },
     {
@@ -892,7 +892,71 @@
                     "Name": "Adventure"
                 }
             ],
-            "Rating": 4.14
+            "Rating": 4.09
+        }
+    },
+    {
+        "Name": "Path of Exile 2",
+        "Slug": "path-of-exile-2",
+        "MyRating": 10,
+        "DateCompleted": "2026-12-12",
+        "System": "PC",
+        "Review": "",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 391403,
+            "Name": "Path of Exile 2",
+            "Slug": "path-of-exile-2",
+            "Released": "2026-12-11",
+            "Description": "\u003Cp\u003EPath of Exile 2 is a new seven-act storyline that is available alongside the original Path of Exile 1 campaign. ... Path of Exile 2 retains all expansion content that has been created over the last six years and introduces a new skill system, ascendancy classes, engine improvements and more.\u003C/p\u003E",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "RPG"
+                },
+                {
+                    "Name": "Massively Multiplayer"
+                }
+            ],
+            "Rating": 3.6
+        }
+    },
+    {
+        "Name": "Hades 2",
+        "Slug": "hades-2",
+        "MyRating": 10,
+        "DateCompleted": "2026-12-28",
+        "System": "PC",
+        "Review": "",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 891238,
+            "Name": "Hades II",
+            "Slug": "hades-ii",
+            "Released": "2025-09-25",
+            "Description": "\u003Cp\u003EThe first-ever sequel from Supergiant Games builds on the best aspects of the original god-like rogue-like dungeon crawler in an all-new, action-packed, endlessly replayable experience rooted in the Underworld of Greek myth and its deep connections to the dawn of witchcraft.\u003Cbr /\u003E\nBATTLE BEYOND THE UNDERWORLD\u003Cbr /\u003E\nAs the immortal Princess of the Underworld, you\u0026#39;ll explore a bigger, deeper mythic world, vanquishing the forces of the Titan of Time with the full might of Olympus behind you, in a sweeping story that continually unfolds through your every setback and accomplishment.\u003Cbr /\u003E\nMASTER WITCHCRAFT AND DARK SORCERY\u003Cbr /\u003E\nInfuse your legendary weapons of Night with ancient magick, so that none may stand in your way. Become stronger still with powerful Boons from more than a dozen Olympian gods, from Apollo to Zeus. There are nearly limitless ways to build your abilities.\u003C/p\u003E",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Action"
+                },
+                {
+                    "Name": "Adventure"
+                },
+                {
+                    "Name": "RPG"
+                },
+                {
+                    "Name": "Indie"
+                }
+            ],
+            "Rating": 4.35
         }
     },
     {
@@ -1291,7 +1355,7 @@
                     "Name": "Adventure"
                 }
             ],
-            "Rating": 4.68
+            "Rating": 4.67
         }
     },
     {
@@ -1317,7 +1381,7 @@
                     "Name": "Adventure"
                 }
             ],
-            "Rating": 4.14
+            "Rating": 4.15
         }
     },
     {
@@ -1753,7 +1817,7 @@
                     "Name": "Action"
                 }
             ],
-            "Rating": 4.24
+            "Rating": 4.21
         }
     },
     {
@@ -2957,7 +3021,7 @@
                     "Name": "Platformer"
                 }
             ],
-            "Rating": 3.97
+            "Rating": 3.96
         }
     },
     {
@@ -2983,7 +3047,7 @@
                     "Name": "Shooter"
                 }
             ],
-            "Rating": 3.4
+            "Rating": 3.41
         }
     },
     {
@@ -3377,16 +3441,16 @@
             "Metacritic": null,
             "Genres": [
                 {
-                    "Name": "Indie"
+                    "Name": "Action"
                 },
                 {
                     "Name": "Adventure"
                 },
                 {
-                    "Name": "Action"
+                    "Name": "RPG"
                 },
                 {
-                    "Name": "RPG"
+                    "Name": "Indie"
                 }
             ],
             "Rating": 3.92
@@ -3813,7 +3877,7 @@
                     "Name": "Shooter"
                 }
             ],
-            "Rating": 3.81
+            "Rating": 3.8
         }
     },
     {
@@ -4125,7 +4189,7 @@
                     "Name": "Sports"
                 }
             ],
-            "Rating": 2.57
+            "Rating": 2.75
         }
     },
     {
@@ -4598,14 +4662,14 @@
             "Name": "Pizza Tower",
             "Slug": "pizza-tower",
             "Released": "2023-01-26",
-            "Description": "",
+            "Description": "\u003Cp\u003EPizza Tower is a fast paced 2D platformer inspired by the Wario Land series, with an emphasis on movement, exploration and score attack. Featuring highly stylized pixel art inspired by the cartoons from the \u0026#39;90s, and a highly energetic soundtrack.\u003Cbr /\u003E\nPeppino Spaghetti, a surprisingly agile and powerful fat balding italian, is on a mission to destroy the titular Pizza Tower in order to save his restaurant from annihilation. Follow him through his rampage across the many wacky floors of the tower, collecting toppings and beating up monsters!\u003Cbr /\u003E\nPLAY as Peppino Spaghetti, the supersonic italian middle-aged man! And sometimes Gustavo.\u003Cbr /\u003E\nEXPLORE up to 5 floors leading to many levels, discover all of their secrets!\u003Cbr /\u003E\nFIGHT some monsters and other weirdos!\u003Cbr /\u003E\nDESTROY everything in your path, including those stupid rats.\u003Cbr /\u003E\nBECOME the Pizza Tower!\u003Cbr /\u003E\nWeird crazy characters and animations!\u003Cbr /\u003E\nAn insanely energetic soundtrack!\u003Cbr /\u003E\nAn unusual platformer formula!\u003Cbr /\u003E\nPlay like you want! Go for the highest score or explore at your own pace!\u003C/p\u003E",
             "Metacritic": null,
             "Genres": [
                 {
-                    "Name": "Indie"
+                    "Name": "Action"
                 },
                 {
-                    "Name": "Action"
+                    "Name": "Indie"
                 }
             ],
             "Rating": 4.17
@@ -4712,7 +4776,7 @@
                     "Name": "Action"
                 }
             ],
-            "Rating": 4.54
+            "Rating": 4.53
         }
     },
     {
@@ -5008,6 +5072,29 @@
         }
     },
     {
+        "Name": "Forza Horizon 6",
+        "Slug": "forza-horizon-6",
+        "MyRating": 8,
+        "DateCompleted": "2026-05-12",
+        "System": "PC",
+        "Review": "",
+        "ImageURI": null,
+        "RawgInfo": {
+            "Id": 1010949,
+            "Name": "Forza Horizon 6",
+            "Slug": "forza-horizon-6",
+            "Released": "2026-05-19",
+            "Description": "\u003Cp\u003EForza Horizon 6 is the next entry in the critically acclaimed and award-winning series of open world driving games. Forza Horizon 6 will launch first on Xbox Series X|S consoles and PC in 2026.\u003C/p\u003E\n\u003Cp\u003EIn Forza Horizon 6, you will get to discover a scenic and breathtaking Japan, where you will build up your racing status to become a Legend at the Horizon Festival.\u003C/p\u003E",
+            "Metacritic": null,
+            "Genres": [
+                {
+                    "Name": "Racing"
+                }
+            ],
+            "Rating": 4.31
+        }
+    },
+    {
         "Name": "Mad Max",
         "Slug": "mad-max",
         "MyRating": 7.9,
@@ -5276,7 +5363,7 @@
                     "Name": "Indie"
                 }
             ],
-            "Rating": 3.98
+            "Rating": 3.97
         }
     },
     {
@@ -5531,7 +5618,7 @@
                     "Name": "Adventure"
                 }
             ],
-            "Rating": 4.11
+            "Rating": 4.1
         }
     },
     {
@@ -5833,12 +5920,9 @@
             "Name": "Call of Duty: WWII",
             "Slug": "call-of-duty-wwii",
             "Released": "2017-11-03",
-            "Description": "Includes Digital Edition Bonus Content: 1,100 Call of Duty Points*\u003Cbr /\u003E\nPRE-ORDER AND GET:\u003Cbr /\u003E\n- Multiplayer Upgrade (Weapon Unlock \u002B 2XP)\u003C/strong\u003E\u003Cbr /\u003E\n- Zombies Camo***\u003Cbr /\u003E\n- Divisions Pack\u003Cbr /\u003E\nCall of Duty\u00AE returns to its roots with Call of Duty\u00AE: WWII - a breathtaking experience that redefines World War II for a new gaming generation. Land in Normandy on D-Day and battle across Europe through iconic locations in history\u2019s most monumental war. Experience classic Call of Duty combat, the bonds of camaraderie, and the unforgiving nature of war against a global power throwing the world into tyranny.\u003Cbr /\u003E\nCall of Duty\u00AE: WWII creates the definitive World War II next generation experience across three different game modes: Campaign, Multiplayer, and Co-Operative. Featuring stunning visuals, the Campaign transports players to the European theater as they engage in an all-new Call of Duty\u00AE story set in iconic World War II battles. Multiplayer marks a return to original, boots-on-the ground Call of Duty gameplay. Authentic weapons and traditional run-and-gun action immerse you in a vast array of World War II-themed locations. The Co-Operative mode unleashes a new and original story in a standalone game experience full of unexpected, adrenaline-pumping moments.\u003C/p\u003E",
+            "Description": "\u003Cp\u003ECall of Duty\u00AE returns to its roots with Call of Duty\u00AE: WWII - a breathtaking experience that redefines World War II for a new gaming generation. Land in Normandy on D-Day and battle across Europe through iconic locations in history\u2019s most monumental war. Experience classic Call of Duty combat, the bonds of camaraderie, and the unforgiving nature of war against a global power throwing the world into tyranny.\u003Cbr /\u003E\nCall of Duty\u00AE: WWII creates the definitive World War II next generation experience across three different game modes: Campaign, Multiplayer, and Co-Operative. Featuring stunning visuals, the Campaign transports players to the European theater as they engage in an all-new Call of Duty\u00AE story set in iconic World War II battles. Multiplayer marks a return to original, boots-on-the ground Call of Duty gameplay. Authentic weapons and traditional run-and-gun action immerse you in a vast array of World War II-themed locations. The Co-Operative mode unleashes a new and original story in a standalone game experience full of unexpected, adrenaline-pumping moments.\u003C/p\u003E",
             "Metacritic": 77,
             "Genres": [
-                {
-                    "Name": "Action"
-                },
                 {
                     "Name": "Shooter"
                 }
@@ -6778,38 +6862,6 @@
                 }
             ],
             "Rating": 3.48
-        }
-    },
-    {
-        "Name": "Path of Exile 2",
-        "Slug": "path-of-exile-2",
-        "MyRating": 10,
-        "DateCompleted": "2026-12-12",
-        "System": "PC",
-        "Review": "",
-        "ImageURI": null,
-        "RawgInfo": {
-            "Id": 391403,
-            "Name": "Path of Exile 2",
-            "Slug": "path-of-exile-2",
-            "Released": "2026-12-11",
-            "Description": "",
-            "Metacritic": null,
-            "Genres": [
-                {
-                    "Name": "Massively Multiplayer"
-                },
-                {
-                    "Name": "Adventure"
-                },
-                {
-                    "Name": "Action"
-                },
-                {
-                    "Name": "RPG"
-                }
-            ],
-            "Rating": 3.6
         }
     }
 ]
