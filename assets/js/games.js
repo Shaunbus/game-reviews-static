@@ -1,63 +1,29 @@
+// =============================================
+// DOM Elements
+// =============================================
+
 const searchInput =
     document.getElementById("search");
+
+const sortSelect =
+    document.getElementById("sort");
+
+const grid =
+    document.getElementById("games");
 
 const allCards = Array.from(
     document.querySelectorAll(".game-card")
 );
 
-searchInput?.addEventListener(
-    "input",
-    function () {
-        let cards =
-            getFilteredCards();
+// =============================================
+// Filtering
+// =============================================
 
-        cards = sortCards(cards);
-
-        if (
-            sortSelect.value.startsWith("rating")
-        ) {
-            renderByRating(cards);
-        }
-        else if (
-            sortSelect.value.startsWith("release")
-        ) {
-            renderByReleaseYear(cards);
-        }
-        else if (
-            sortSelect.value.startsWith("complete")
-        ) {
-            renderByCompleted(cards);
-        }
-        else {
-            renderByName(cards);
-        }
-    });
-
-const sortSelect = document.getElementById("sort");
-
-sortSelect?.addEventListener(
-    "change",
-    function () {
-        let cards =
-            getFilteredCards();
-
-        cards = sortCards(cards);
-
-        if (this.value.startsWith("release")) {
-            renderByReleaseYear(cards);
-        }
-        else if (this.value.startsWith("complete")) {
-            renderByCompleted(cards);
-        }
-        else if (this.value.startsWith("rating")) {
-            renderByRating(cards);
-        }
-        else {
-            renderByName(cards);
-        }
-    }
-);
-
+/**
+ * Returns cards whose names match the current search text.
+ *
+ * @returns {HTMLElement[]} The matching game cards.
+ */
 function getFilteredCards() {
     const search =
         searchInput.value.toLowerCase();
@@ -66,16 +32,16 @@ function getFilteredCards() {
         card.dataset.name.includes(search));
 }
 
-function renderByName(cards) {
-    const grid =
-        document.getElementById("games");
+// =============================================
+// Sorting
+// =============================================
 
-    grid.innerHTML = "";
-
-    cards.forEach(card =>
-        grid.appendChild(card));
-}
-
+/**
+ * Sorts a collection of game cards using the selected sort option.
+ *
+ * @param {HTMLElement[]} cards - The cards to sort.
+ * @returns {HTMLElement[]} The sorted cards.
+ */
 function sortCards(cards) {
     switch (sortSelect.value) {
         case "rating-desc":
@@ -171,19 +137,39 @@ function sortCards(cards) {
                     a.dataset.name));
             break;
     }
+
     return cards;
 }
 
-function renderByRating(cards) {
-    const grid =
-        document.getElementById("games");
+// =============================================
+// Rendering
+// =============================================
 
+/**
+ * Renders cards without adding section headers.
+ *
+ * @param {HTMLElement[]} cards - The cards to render.
+ */
+function renderByName(cards) {
+    grid.innerHTML = "";
+
+    cards.forEach(card =>
+        grid.appendChild(card));
+}
+
+/**
+ * Renders cards beneath rating category headers.
+ *
+ * @param {HTMLElement[]} cards - The cards to render.
+ */
+function renderByRating(cards) {
     grid.innerHTML = "";
 
     let currentRating = null;
 
     cards.forEach(card => {
-        const rating = Math.floor(Number(card.dataset.rating))
+        const rating =
+            Math.floor(Number(card.dataset.rating));
 
         if (rating !== currentRating) {
             currentRating = rating;
@@ -239,48 +225,38 @@ function renderByRating(cards) {
     });
 }
 
+/**
+ * Renders cards beneath their release year headers.
+ *
+ * @param {HTMLElement[]} cards - The cards to render.
+ */
 function renderByReleaseYear(cards) {
-    const grid =
-        document.getElementById("games");
-
-    grid.innerHTML = "";
-
-    let currentYear = null;
-
-    cards.forEach(card => {
-        const year =
-            card.dataset.release.substring(0, 4);
-
-        if (year !== currentYear) {
-            currentYear = year;
-
-            const header =
-                document.createElement("h2");
-
-            header.className =
-                "group-header";
-
-            header.textContent =
-                currentYear;
-
-            grid.appendChild(header);
-        }
-
-        grid.appendChild(card);
-    });
+    renderByYear(cards, "release");
 }
 
+/**
+ * Renders cards beneath their completion year headers.
+ *
+ * @param {HTMLElement[]} cards - The cards to render.
+ */
 function renderByCompleted(cards) {
-    const grid =
-        document.getElementById("games");
+    renderByYear(cards, "complete");
+}
 
+/**
+ * Renders cards beneath a year header derived from a card data attribute.
+ *
+ * @param {HTMLElement[]} cards - The cards to render.
+ * @param {"release" | "complete"} dateAttribute - The card date attribute to group by.
+ */
+function renderByYear(cards, dateAttribute) {
     grid.innerHTML = "";
 
     let currentYear = null;
 
     cards.forEach(card => {
         const year =
-            card.dataset.complete.substring(0, 4);
+            card.dataset[dateAttribute].substring(0, 4);
 
         if (year !== currentYear) {
             currentYear = year;
@@ -300,6 +276,63 @@ function renderByCompleted(cards) {
         grid.appendChild(card);
     });
 }
+
+// =============================================
+// Filtering and Rendering
+// =============================================
+
+/**
+ * Applies the active search and sort options, then renders the results.
+ */
+function applySearchAndSort() {
+    const cards =
+        sortCards(getFilteredCards());
+
+    if (sortSelect.value.startsWith("rating")) {
+        renderByRating(cards);
+    }
+    else if (sortSelect.value.startsWith("release")) {
+        renderByReleaseYear(cards);
+    }
+    else if (sortSelect.value.startsWith("complete")) {
+        renderByCompleted(cards);
+    }
+    else {
+        renderByName(cards);
+    }
+}
+
+// =============================================
+// Event Handlers
+// =============================================
+
+/**
+ * Updates the rendered game cards when the search text changes.
+ */
+function handleSearchInput() {
+    applySearchAndSort();
+}
+
+/**
+ * Updates the rendered game cards when the sort option changes.
+ */
+function handleSortChange() {
+    applySearchAndSort();
+}
+
+// =============================================
+// Initialization
+// =============================================
+
+searchInput?.addEventListener(
+    "input",
+    handleSearchInput
+);
+
+sortSelect?.addEventListener(
+    "change",
+    handleSortChange
+);
 
 sortSelect.value = "rating-desc";
 
